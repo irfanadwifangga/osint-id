@@ -1,0 +1,70 @@
+{
+  "domain": "lions.finance",
+  "ip_info": {
+    "ip": "153.92.12.131",
+    "isp": "HOSTINGER ID",
+    "org": "-",
+    "as": "AS47583 Hostinger Operations UAB",
+    "country": "Indonesia",
+    "city": "Jakarta, Jakarta",
+    "reverse": "-"
+  },
+  "rdap": {
+    "domain": "lions.finance",
+    "registrar": "HOSTINGER operations, UAB",
+    "abuse_email": "abuse@hostinger.com",
+    "abuse_phone": "tel:+370.64503378",
+    "created": "2026-11-19T08:06:45.428Z",
+    "updated": "2026-11-24T08:07:36.646Z",
+    "expires": "2027-11-19T08:06:45.428Z",
+    "nameservers": [
+      "athena.dns-parking.com",
+      "apollo.dns-parking.com"
+    ],
+    "status": [
+      "client transfer prohibited"
+    ],
+    "registrant": [
+      "Redacted / Privacy Protected"
+    ]
+  },
+  "dns": {
+    "A": [
+      "153.92.12.131",
+      "91.108.119.253"
+    ],
+    "AAAA": [
+      "2a02:4780:1b:e1bb:871b:af01:6d05:eb0d",
+      "2a02:4780:1c:b036:ecbf:97b0:4cf1:511d"
+    ],
+    "MX": [],
+    "NS": [
+      "apollo.dns-parking.com.",
+      "athena.dns-parking.com."
+    ],
+    "TXT": [],
+    "CNAME": []
+  },
+  "ssl": {
+    "common_name": "lions.finance",
+    "issuer": "Let's Encrypt",
+    "valid_from": "Nov 19 07:25:03 2026 GMT",
+    "valid_until": "Feb 17 07:25:02 2027 GMT",
+    "sans": [
+      "lions.finance",
+      "www.lions.finance"
+    ]
+  },
+  "subdomains_crtsh": [],
+  "web_scan": {
+    "final_url": "https://lions.finance",
+    "status_code": 200,
+    "server": "hcdn",
+    "powered_by": "HostingerWebsiteBuilder",
+    "title": "cs lion air goup | lion group",
+    "phones_found": [],
+    "emails_found": [],
+    "wa_links": [],
+    "social_links": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "domain": "akiza.studio",
+  "ip_info": {
+    "ip": "64.29.17.1",
+    "isp": "Amazon.com, Inc.",
+    "org": "Vercel, Inc",
+    "as": "AS16509 Amazon.com, Inc.",
+    "country": "United States",
+    "city": "Walnut, California",
+    "reverse": "-"
+  },
+  "rdap": {
+    "domain": "akiza.studio",
+    "registrar": "Name.com, Inc.",
+    "abuse_email": "abuse@name.com",
+    "abuse_phone": "tel:+1.7203101849",
+    "created": "2025-12-12T19:53:03.719Z",
+    "updated": "2026-08-12T05:00:29.37Z",
+    "expires": "2026-12-12T19:53:03.719Z",
+    "nameservers": [
+      "ns4fmx.name.com",
+      "ns3cfp.name.com",
+      "ns1.vercel-dns.com",
+      "ns2.vercel-dns.com"
+    ],
+    "status": [
+      "client transfer prohibited"
+    ],
+    "registrant": [
+      "Redacted / Privacy Protected"
+    ]
+  },
+  "dns": {
+    "A": [
+      "64.29.17.1",
+      "64.29.17.65"
+    ],
+    "AAAA": [],
+    "MX": [],
+    "NS": [
+      "ns3cfp.name.com.",
+      "ns4fmx.name.com.",
+      "ns1.vercel-dns.com.",
+      "ns2.vercel-dns.com."
+    ],
+    "TXT": [
+      "\"google-site-verification=ciq2NNfcbx4Z4Nil4pkdQCjcXdwowI823eePjVC2Vkg\""
+    ],
+    "CNAME": []
+  },
+  "ssl": {
+    "common_name": "akiza.studio",
+    "issuer": "Let's Encrypt",
+    "valid_from": "Oct 19 12:22:20 2026 GMT",
+    "valid_until": "Jan 17 12:22:19 2027 GMT",
+    "sans": [
+      "akiza.studio"
+    ]
+  },
+  "subdomains_crtsh": [],
+  "web_scan": {
+    "final_url": "https://www.akiza.studio/",
+    "status_code": 200,
+    "server": "Vercel",
+    "powered_by": "Next.js",
+    "title": "Nagatsu Akiza — Mixing & Mastering Commissions",
+    "phones_found": [],
+    "emails_found": [
+      "nagatsuakiza@gmail.com"
+    ],
+    "wa_links": [],
+    "social_links": [
+      "https://instagram.com/nagatsuakiza",
+      "https://youtube.com/@nagatsuakiza"
+    ]
+  }
+}
